@@ -1,4 +1,4 @@
-# C01 Developments Homebrew tap
+# C01 Homebrew tap
 
 ```bash
 brew install c01-dev/tap/strata
